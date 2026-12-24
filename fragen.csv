@@ -1,0 +1,12 @@
+frage,antwort,datei,seite
+"Wer hat das Handbuch erstellt?","Max Mustermann","test_handbuch.pdf",1
+"Wie viele Mitarbeiter hat die Musterfirma?","25","test_handbuch.pdf",2
+"Wann wurde die Musterfirma GmbH gegründet?","15. März 2020","test_handbuch.pdf",2
+"Wie lange ist die Geld-zurück-Garantie?","30 Tage","test_handbuch.pdf",3
+"Wohin muss die Ware zurückgesendet werden?","Berliner Str. 123, 10115 Berlin","test_handbuch.pdf",3
+"Wie lange dauert die Erstattung?","14 Tage","test_handbuch.pdf",3
+"Wie erreiche ich den Support per Email?","support@musterfirma.de","test_handbuch.pdf",4
+"Wie lautet die Support-Telefonnummer?","+49 30 12345678","test_handbuch.pdf",4
+"Wann hat der Support am Samstag geöffnet?","10:00 - 14:00 Uhr","test_handbuch.pdf",4
+"Gibt es einen 24/7 Notfall-Support?","Ja, +49 30 99999999","test_handbuch.pdf",4
+"Was ist die Hauptstadt von Frankreich?","Nicht gefunden","test_handbuch.pdf",1
